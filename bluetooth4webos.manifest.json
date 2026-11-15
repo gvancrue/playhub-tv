@@ -1,13 +1,13 @@
 {
   "id": "bluetooth4webos",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "type": "web",
   "title": "Bluetooth for Old webOS",
   "appDescription": "Bluetooth controllers, speakers and headphones for old webOS TVs (made on webOS 4.5), with notifications when they connect. Runs in the background, reconnects your favorite speaker when the TV turns on, and keeps controllers readable by Moonlight and RetroArch (no need for the old Gamepads app).",
   "iconUri": "https://raw.githubusercontent.com/gvancrue/playhub-tv/main/bluetooth4webos-icon.png",
   "sourceUrl": "https://github.com/gvancrue/playhub-tv",
   "rootRequired": true,
-  "ipkUrl": "https://raw.githubusercontent.com/gvancrue/playhub-tv/main/bluetooth4webos_0.4.1_all.ipk",
-  "ipkHash": { "sha256": "7ebb8cc57e75bf311514434068700de3bbb1062b91cd59e58d083b43d78764e4" },
-  "ipkSize": 126074
+  "ipkUrl": "https://raw.githubusercontent.com/gvancrue/playhub-tv/main/bluetooth4webos_0.4.2_all.ipk",
+  "ipkHash": { "sha256": "11fd3394acca0a8473f5c0ba1bc5def18b9f1ce4a8a52ed680368f6edffd2dcc" },
+  "ipkSize": 126598
 }
