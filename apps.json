@@ -13,12 +13,12 @@
     },
     {
       "id": "bluetooth4webos",
-      "title": "Bluetooth for Old webOS",
+      "title": "Old webOS Toolkit",
       "iconUri": "https://raw.githubusercontent.com/gvancrue/playhub-tv/main/bluetooth4webos-icon.png",
       "manifestUrl": "https://raw.githubusercontent.com/gvancrue/playhub-tv/main/bluetooth4webos.manifest.json",
       "category": "utilities",
       "pool": "main",
-      "shortDescription": "Controllers, speakers and headphones for old webOS, with notifications. Works in the background.",
+      "shortDescription": "Bluetooth, controller as remote, memory saver and diagnostics for old webOS. Runs in the background.",
       "rootRequired": true
     }
   ]
