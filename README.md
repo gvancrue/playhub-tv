@@ -62,7 +62,7 @@ To uninstall from the PC: `PlayHub.ps1 -Uninstall` (your games stay in Sunshine;
 - **Want to wake the PC from the TV?** Enable Wake-on-LAN in your BIOS and network adapter, and keep the PC on a cable.
 - **Something's off?** On the TV go to **Controllers → Diagnostics**. It shows the whole picture, including the service log. A photo of that screen says almost everything.
 
-## Bluetooth for Old webOS (beta) · v0.4.3
+## Bluetooth for Old webOS (beta) · v0.4.4
 
 A separate, standalone app (it doesn't need Arcade) for everything Bluetooth on old webOS TVs. Made on webOS 4.5. Install it from the same Homebrew Channel repository.
 
@@ -84,7 +84,8 @@ A separate, standalone app (it doesn't need Arcade) for everything Bluetooth on 
 **Also**
 - **Replaces the old "Gamepads" app** ([webos-gamepad](https://github.com/Superd22/webos-gamepad)): it fixes controller permissions so Moonlight, RetroArch and other apps can read them, and cleans up stale controller entries at startup. You can uninstall Gamepads.
 - If you also use Arcade, Arcade reads your controller through it from the very first second.
-- **Diagnostics** screen with its log, for when something doesn't connect.
+- **Free memory automatically:** old webOS TVs keep every video app you leave (Netflix, Prime Video, YouTube…) open in the background, and when memory runs out the TV can turn off or restart by itself. The app closes video apps you left behind after 10 minutes, or right away when memory runs low. It never touches the app in front, your launcher, LG home, HDMI inputs or music apps. You can turn it off in Settings.
+- **Diagnostics** screen with its log and a "black box" (memory and power events, kept across restarts), for when something doesn't connect or the TV turns off by itself.
 - Uninstalling it leaves nothing behind: the background program removes its own autostart and stops.
 
 It's a first version: speaker auto-connect and sound switching depend on your TV model.

@@ -8,6 +8,6 @@
   "sourceUrl": "https://github.com/gvancrue/playhub-tv",
   "rootRequired": true,
   "ipkUrl": "https://raw.githubusercontent.com/gvancrue/playhub-tv/main/com.playhub.tv_1.7.9_all.ipk",
-  "ipkHash": { "sha256": "5e7a78a335fd068358306fc89c9e028f0901bd570d8a8072eb0d005c1a3e0ae7" },
-  "ipkSize": 144784
+  "ipkHash": { "sha256": "3e114739113e6dbc600c104b0821c6aef27f0c82d74687bf0e288a442c9cf466" },
+  "ipkSize": 144826
 }
