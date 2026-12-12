@@ -1,13 +1,13 @@
 {
   "id": "com.playhub.tv",
-  "version": "1.8.3",
+  "version": "1.8.4",
   "type": "web",
   "title": "Arcade",
   "appDescription": "Your PC game library on the TV, Apple TV style (formerly PlayHub). Pick a game and it streams from your PC with Sunshine and Moonlight.",
   "iconUri": "https://raw.githubusercontent.com/gvancrue/playhub-tv/main/icon.png",
   "sourceUrl": "https://github.com/gvancrue/playhub-tv",
   "rootRequired": true,
-  "ipkUrl": "https://raw.githubusercontent.com/gvancrue/playhub-tv/main/com.playhub.tv_1.8.3_all.ipk",
-  "ipkHash": { "sha256": "e5a1540dcf3e92b3efd8a1dbe5e4e5b18b7153591be5bc0de61b94c678a7bf1f" },
-  "ipkSize": 145104
+  "ipkUrl": "https://raw.githubusercontent.com/gvancrue/playhub-tv/main/com.playhub.tv_1.8.4_all.ipk",
+  "ipkHash": { "sha256": "1116e3de194e9baaf1bb45c7729c5f5c78714b167da071a5aa0098d6b3d34cf4" },
+  "ipkSize": 145504
 }
