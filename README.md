@@ -4,7 +4,7 @@
 
 **The idea:** turn on your TV, open Arcade, make sure your PC is on with **Sunshine** running, and start playing. No opening Moonlight, no typing IPs, no hunting for the game in a list.
 
-![version](https://img.shields.io/badge/version-1.9.1-8b9bff) ![webOS](https://img.shields.io/badge/webOS-4.5%20(rooted)-555)
+![version](https://img.shields.io/badge/version-1.9.2-8b9bff) ![webOS](https://img.shields.io/badge/webOS-4.5%20(rooted)-555)
 
 ---
 
@@ -62,7 +62,7 @@ To uninstall from the PC: `PlayHub.ps1 -Uninstall` (your games stay in Sunshine;
 - **Want to wake the PC from the TV?** Enable Wake-on-LAN in your BIOS and network adapter, and keep the PC on a cable.
 - **Something's off?** On the TV go to **Controllers → Diagnostics**. It shows the whole picture, including the service log. A photo of that screen says almost everything.
 
-## Old webOS Toolkit (beta) · v0.5.3
+## Old webOS Toolkit (beta) · v0.5.4
 
 *Formerly "Bluetooth for Old webOS".* A separate, standalone app (it doesn't need Arcade) with the things old webOS TVs are missing: Bluetooth done right, your controller as a TV remote, a memory saver that keeps the TV from crashing, and diagnostics. Made on webOS 4.5. Install it from the same Homebrew Channel repository. Everything runs in one small background program, so it stays light on the TV's memory.
 
