@@ -1,13 +1,13 @@
 {
   "id": "bluetooth4webos",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "type": "web",
   "title": "Old webOS Toolkit",
   "appDescription": "The missing toolkit for old webOS TVs (made on webOS 4.5): Bluetooth controllers, speakers and headphones with notifications, your favorite speaker connected without prompts, your controller as a TV remote, a memory saver that stops the TV from crashing, and diagnostics. Runs quietly in the background (formerly Bluetooth for Old webOS).",
   "iconUri": "https://raw.githubusercontent.com/gvancrue/playhub-tv/main/bluetooth4webos-icon.png",
   "sourceUrl": "https://github.com/gvancrue/playhub-tv",
   "rootRequired": true,
-  "ipkUrl": "https://raw.githubusercontent.com/gvancrue/playhub-tv/main/bluetooth4webos_0.6.2_all.ipk",
-  "ipkHash": { "sha256": "362a8901c0367e133eeb37934968ef51c6c384533cf0c1c587a52aba628f6a3d" },
-  "ipkSize": 175412
+  "ipkUrl": "https://raw.githubusercontent.com/gvancrue/playhub-tv/main/bluetooth4webos_0.6.3_all.ipk",
+  "ipkHash": { "sha256": "0abc253b31c8b542abd652bc68d3f48fd3134c1725dd0ad9124195476e5ccdcf" },
+  "ipkSize": 182880
 }
