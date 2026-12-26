@@ -62,7 +62,7 @@ To uninstall from the PC: `PlayHub.ps1 -Uninstall` (your games stay in Sunshine;
 - **Want to wake the PC from the TV?** Enable Wake-on-LAN in your BIOS and network adapter, and keep the PC on a cable.
 - **Something's off?** On the TV go to **Controllers → Diagnostics**. It shows the whole picture, including the service log. A photo of that screen says almost everything.
 
-## Old webOS Toolkit (beta) · v0.6.0
+## Old webOS Toolkit (beta) · v0.6.1
 
 *Formerly "Bluetooth for Old webOS".* A separate, standalone app (it doesn't need Arcade) with the things old webOS TVs are missing: Bluetooth done right, your controller as a TV remote, a memory saver that keeps the TV from crashing, and diagnostics. Made on webOS 4.5. Install it from the same Homebrew Channel repository. Everything runs in one small background program, so it stays light on the TV's memory.
 
@@ -74,7 +74,7 @@ To uninstall from the PC: `PlayHub.ps1 -Uninstall` (your games stay in Sunshine;
 3. That's it. Updates from Homebrew Channel apply by themselves too, no need to open the app again.
 
 **Every day**
-- **Controller:** turn it on (usually the Home / Guide button) and it reconnects to the TV. You'll see "*8BitDo Ultimate 2 Wireless connected*" over whatever you're watching, and it's ready for Moonlight, Arcade, RetroArch… Also works for controllers on USB or their own 2.4 GHz receiver, including **"PC mode" (XInput) receivers that old webOS can't read**, like the 8BitDo Ultimate 2C's: the Toolkit brings its own small driver for them, with vibration. Arcade and the Toolkit show how each controller is connected (Bluetooth, 2.4G receiver or USB).
+- **Controller:** turn it on (usually the Home / Guide button) and it reconnects to the TV. You'll see "*8BitDo Ultimate 2 Wireless connected*" over whatever you're watching, and it's ready for Moonlight, Arcade, RetroArch… Also works for controllers on USB or their own 2.4 GHz receiver.
 - **Speaker / headphones:** your favorite ★ (the first one you connect becomes the favorite; you can change it) connects by itself right when the TV turns on and takes the TV sound **without webOS's "switch sound output?" prompt**. Speakers without ★ work as usual (webOS asks). If the favorite is off at that moment, it keeps trying for a few minutes. *(The no-prompt trick uses `com.webos.service.btaudiosrc`, found by the webosbrew community; if your TV doesn't have it, the app falls back to the standard way.)*
 - **Notifications** when anything Bluetooth connects or disconnects.
 
